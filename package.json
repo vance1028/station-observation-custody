@@ -9,6 +9,12 @@
   "scripts": {
     "start": "node src/capture.mjs inspect",
     "capture": "node src/capture.mjs stream",
-    "test": "node --test"
+    "test": "node --test",
+    "demo:setup": "node scripts/demo.mjs setup",
+    "demo:run": "node scripts/demo.mjs run",
+    "demo:status": "node scripts/demo.mjs status",
+    "demo:stop": "node scripts/demo.mjs stop",
+    "demo:clean": "node scripts/demo.mjs clean",
+    "generate": "node scripts/generate.mjs"
   }
 }
