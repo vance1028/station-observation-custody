@@ -1,0 +1,14 @@
+{
+  "name": "observation-custody",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.22.2"
+  },
+  "scripts": {
+    "start": "node src/capture.mjs inspect",
+    "capture": "node src/capture.mjs stream",
+    "test": "node --test"
+  }
+}

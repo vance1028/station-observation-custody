@@ -1,0 +1,14 @@
+{"id": "cap-01", "kind": "manifest-seen", "source": "RIDGE", "at": 8, "data": {"observation": "VALLEY-17", "revision": 1}}
+{"id": "cap-02", "kind": "contact", "source": "RIDGE", "at": 10, "data": {"peer": "EAST", "contact": "r-e-1", "state": "open"}}
+{"id": "cap-03", "kind": "chunk", "source": "RIDGE", "at": 11, "data": {"peer": "EAST", "contact": "r-e-1", "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142", "object": "light-a.bin", "offset": 0, "length": 32768}}
+{"id": "cap-04", "kind": "contact", "source": "RIDGE", "at": 15, "data": {"peer": "EAST", "contact": "r-e-1", "state": "close"}}
+{"id": "cap-05", "kind": "contact", "source": "RIDGE", "at": 20, "data": {"peer": "WEST", "contact": "r-w-1", "state": "open"}}
+{"id": "cap-06", "kind": "chunk", "source": "RIDGE", "at": 21, "data": {"peer": "WEST", "contact": "r-w-1", "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142", "object": "light-a.bin", "offset": 32768, "length": 32768}}
+{"id": "cap-07", "kind": "chunk", "source": "RIDGE", "at": 22, "data": {"peer": "WEST", "contact": "r-w-1", "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142", "object": "light-a.bin", "offset": 65536, "length": 8192}}
+{"id": "cap-08", "kind": "contact", "source": "RIDGE", "at": 23, "data": {"peer": "WEST", "contact": "r-w-1", "state": "close"}}
+{"id": "cap-09", "kind": "contact", "source": "RIDGE", "at": 28, "data": {"peer": "WEST", "contact": "r-w-2", "state": "open"}}
+{"id": "cap-10", "kind": "chunk", "source": "RIDGE", "at": 29, "data": {"peer": "WEST", "contact": "r-w-2", "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142", "object": "light-a.bin", "offset": 73728, "length": 4096}}
+{"id": "cap-11", "kind": "contact", "source": "WEST", "at": 40, "data": {"peer": "ARCHIVE", "contact": "w-a-1", "state": "open"}}
+{"id": "cap-12", "kind": "contact", "source": "EAST", "at": 45, "data": {"peer": "ARCHIVE", "contact": "e-a-1", "state": "open"}}
+{"id": "cap-13", "kind": "chunk", "source": "RIDGE", "at": 48, "data": {"peer": "WEST", "contact": "r-w-2", "sha256": "205f59b5f4192384a634828110b2a83665e1b61e1ed443e2e4fcfad5380894dc", "object": "light-a.bin", "offset": 0, "length": 1024}}
+{"id": "cap-14", "kind": "hold-request", "source": "NIGHT-DESK", "at": 65, "data": {"relay": "EAST", "observation": "VALLEY-18", "revision": 1, "latestContactMs": 85}}

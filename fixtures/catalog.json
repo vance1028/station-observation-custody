@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "RIDGE",
+      "role": "instrument",
+      "byteLimit": 196608
+    },
+    {
+      "id": "EAST",
+      "role": "relay",
+      "byteLimit": 163840
+    },
+    {
+      "id": "WEST",
+      "role": "relay",
+      "byteLimit": 131072
+    },
+    {
+      "id": "ARCHIVE",
+      "role": "archive",
+      "byteLimit": 524288
+    }
+  ],
+  "contacts": [
+    {
+      "a": "RIDGE",
+      "b": "EAST",
+      "bytesPerContact": 49152
+    },
+    {
+      "a": "RIDGE",
+      "b": "WEST",
+      "bytesPerContact": 40960
+    },
+    {
+      "a": "EAST",
+      "b": "ARCHIVE",
+      "bytesPerContact": 65536
+    },
+    {
+      "a": "WEST",
+      "b": "ARCHIVE",
+      "bytesPerContact": 57344
+    }
+  ],
+  "roles": [
+    "light",
+    "dark",
+    "health"
+  ]
+}

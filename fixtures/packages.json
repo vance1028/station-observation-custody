@@ -1,0 +1,77 @@
+[
+  {
+    "observation": "VALLEY-17",
+    "revision": 1,
+    "capturedMs": 8000,
+    "items": [
+      {
+        "role": "light",
+        "object": "light-a.bin",
+        "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142",
+        "bytes": 77824
+      },
+      {
+        "role": "dark",
+        "object": "dark-shared.bin",
+        "sha256": "61d91757286cca3276191831e1a99770e0882303cbb86aabf3356a589ae48bbb",
+        "bytes": 32768
+      },
+      {
+        "role": "health",
+        "object": "health-1.bin",
+        "sha256": "833bd8eb1c38a9042c49955a3ad3fd598b1e42a511c6ca02c862c2c584e9d6e5",
+        "bytes": 4096
+      }
+    ]
+  },
+  {
+    "observation": "VALLEY-17",
+    "revision": 2,
+    "capturedMs": 8000,
+    "items": [
+      {
+        "role": "light",
+        "object": "light-b.bin",
+        "sha256": "205f59b5f4192384a634828110b2a83665e1b61e1ed443e2e4fcfad5380894dc",
+        "bytes": 98304
+      },
+      {
+        "role": "dark",
+        "object": "dark-shared.bin",
+        "sha256": "61d91757286cca3276191831e1a99770e0882303cbb86aabf3356a589ae48bbb",
+        "bytes": 32768
+      },
+      {
+        "role": "health",
+        "object": "health-1.bin",
+        "sha256": "833bd8eb1c38a9042c49955a3ad3fd598b1e42a511c6ca02c862c2c584e9d6e5",
+        "bytes": 4096
+      }
+    ]
+  },
+  {
+    "observation": "VALLEY-18",
+    "revision": 1,
+    "capturedMs": 17000,
+    "items": [
+      {
+        "role": "light",
+        "object": "light-a.bin",
+        "sha256": "eea36754c526c8a319bfdaaa37a1d50a435eccef596a13cfaf17536987990142",
+        "bytes": 77824
+      },
+      {
+        "role": "dark",
+        "object": "dark-shared.bin",
+        "sha256": "61d91757286cca3276191831e1a99770e0882303cbb86aabf3356a589ae48bbb",
+        "bytes": 32768
+      },
+      {
+        "role": "health",
+        "object": "health-2.bin",
+        "sha256": "c7c271d4145098062671a4810eec0e0209b342c890a7860ed95b3ea6550d6e7c",
+        "bytes": 4096
+      }
+    ]
+  }
+]
